@@ -62,46 +62,64 @@ const ORGANIZATION_ROSTER: {
   alumni: RosterMember[];
 } = {
   eboard: [
-    { name: "Cannon Spencer", role: "President & Software Lead", major: "CPE", year: "'26", image: "/images/teams/CannonSpencer.png", linkedin: "https://www.linkedin.com/in/cannon-spencer/" },
-    { name: "Sarah Kim", role: "External Vice President", major: "ACT", year: "'27", image: "/images/teams/SarahKim.png", linkedin: "https://www.linkedin.com/in/sarahkimuf/" },
+    { name: "Logan Thomley", role: "President", major: "CS", year: "'28", image: "/images/teams/LoganThomley.jpg", linkedin: "https://www.linkedin.com/in/loganthomley/" },
     { name: "Zander Dyal", role: "Internal Vice President", major: "ME", year: "'28", image: "/images/teams/ZanderDyal.jpg", linkedin: "https://www.linkedin.com/in/zander-dyal/" },
   ],
   gatr1: [
     { name: "Davis Lester", role: "GATR1 Captain", major: "EE", year: "'28", image: "/images/teams/DavisLester.jpg", linkedin: "https://www.linkedin.com/in/davis-lester/" },
-    { name: "Logan Thomley", role: "Build Lead", major: "CS", year: "'28", image: "/images/teams/LoganThomley.webp", linkedin: "https://www.linkedin.com/in/loganthomley/" },
-    { name: "Jason Iduyan", role: "Designer", major: "CPE", year: "'29", image: "/images/teams/JasonIduyan.png", linkedin: "https://www.linkedin.com/in/jasoniduyan/" },
-    { name: "Lizzie Marchand", role: "Notebooker", major: "ARC", year: "'29", image: "/images/teams/LizzieMarchand.png", linkedin: "https://www.linkedin.com/in/elizabeth-marchand-ba8a9a2a5/" },
-    { name: "Brian Lin", role: "Programmer", major: "ME", year: "'28", image: "/images/teams/BrianLin.png", linkedin: "https://www.linkedin.com/in/brian-linuf/" },
-    { name: "Corina Polanco", role: "Builder", major: "ME", year: "'29", image: "/images/teams/CorinaPolanco.png", linkedin: "" },
-    { name: "Sebastian Lopez", role: "Build Design and Software", major: "ME", year: "'29", image: "/images/teams/SebastianLopez.png", linkedin: "https://www.linkedin.com/in/sebaslope/" },
-    { name: "Adam Westphal", role: "Notebook & Strategy", major: "PSE", year: "'29", image: "/images/teams/AdamWestphal.png", linkedin: "https://www.linkedin.com/in/adam-westphal-229v2733j/" },
-    { name: "Jacob Sabelli", role: "Build & Design", major: "ME", year: "'29", image: "/images/teams/JacobSabelli.png", linkedin: "https://www.linkedin.com/in/jacob-sabelli-aa2811386/" },
+    { name: "Jason Iduyan", role: "Design Lead", major: "CPE", year: "'29", image: "/images/teams/JasonIduyan.jpg", linkedin: "https://www.linkedin.com/in/jasoniduyan/" },
+    { name: "Lizzie Marchand", role: "Notebook Lead", major: "ARC", year: "'29", image: "/images/teams/LizzieMarchand.jpg", linkedin: "https://www.linkedin.com/in/elizabeth-marchand/" },
+    { name: "Owen Colley", role: "Programmer & Builder", major: "CS", year: "'29", image: "/images/teams/OwenColley.jpg", linkedin: "https://www.linkedin.com/in/owenhcolley" },
+    { name: "Matthew Delatorre", role: "Builder & Notebook", major: "ME", year: "'30", image: "/images/teams/MatthewDelatorre.jpg", linkedin: "https://www.linkedin.com/in/matthew-delatorre-476bb02b3" },
+    { name: "David Dong", role: "Programmer & Builder", major: "CPE", year: "'30", image: "/images/teams/DavidDong.jpg", linkedin: "https://www.linkedin.com/in/houjun-dong" },
+    { name: "John Drawdy", role: "Designer & Builder", major: "ME", year: "'30", image: "/images/teams/JohnDrawdy.jpg" },
+    { name: "Dylan Lester", role: "Designer & Builder", major: "ME", year: "'30", image: "/images/teams/DylanLester.jpg", linkedin: "https://www.linkedin.com/in/lester-32p" },
+    { name: "Jay Manohar", role: "Designer & Builder", major: "ME", year: "'30", image: "/images/teams/JayManohar.jpg", linkedin: "https://www.linkedin.com/in/jay-manohar-69468a374" },
+    { name: "Jacob Sabelli", role: "Designer & Builder", major: "ME", year: "'29", image: "/images/teams/JacobSabelli.jpg", linkedin: "https://www.linkedin.com/in/jacob-sabelli/" },
+    { name: "Adam Westphal", role: "Builder & Notebook", major: "PSE", year: "'29", image: "/images/teams/AdamWestphal.jpg", linkedin: "https://www.linkedin.com/in/adam-westphal-creol" },
   ],
   gatr2: [
-    { name: "Will Schweisguth", role: "GATR2 Captain", major: "ME", year: "'28", image: "/images/teams/WillSchweisguth.png", linkedin: "https://www.linkedin.com/in/williamschw/" },
-    { name: "Anastacia Delany", role: "Builder", major: "ME", year: "'29", image: "/images/teams/AnastaciaDelany.png", linkedin: "https://www.linkedin.com/in/anastacia-delany/" },
-    { name: "Brady Warner", role: "Programming Lead", major: "ME", year: "'28", image: "/images/teams/BradyWarner.png", linkedin: "https://www.linkedin.com/in/bradywarner1" },
-    { name: "Vennela Sadineni", role: "Programmer", major: "CPE", year: "'29", image: "/images/teams/VennelaSadineni.png", linkedin: "https://www.linkedin.com/in/vennela-sadineni-662811293/" },
-    { name: "David Arceo", role: "Designer", major: "BE", year: "'27", image: "/images/teams/DavidArceo.png", linkedin: "https://www.linkedin.com/in/david-arceo-zamora/" },
-    { name: "Connor Martin", role: "Programmer", major: "CPE", year: "'28", image: "/images/teams/ConnorMartin.png", linkedin: "https://www.linkedin.com/in/connor-d-martin/" },
-    { name: "Edison Lara-Bojay", role: "Electronics Lead", major: "EE", year: "'28", image: "/images/teams/EdisonLara-Bojay.png", linkedin: "https://www.linkedin.com/in/edison-lara-bojay/" },
-    { name: "Sagan Giardino", role: "Electronics", major: "EE", year: "'28", image: "/images/teams/SaganGiardino.png", linkedin: "https://www.linkedin.com/in/sagangiardino/" },
-    { name: "Hector Nava", role: "Designer", major: "ME", year: "'29", image: "/images/teams/HectorNava.jpg", linkedin: "https://www.linkedin.com/in/hnava12/" },
-    { name: "Joseph Cavnar", role: "Designer", major: "ME", year: "'28", image: "/images/teams/JosephCavnar.png", linkedin: "https://www.linkedin.com/in/joseph-cavnar/" },
-    { name: "Khang Lam", role: "Builder", major: "ME", year: "'29", image: "/images/teams/KhangLam.png", linkedin: "https://www.linkedin.com/in/khang-lam-5b969b30a/" },
-    { name: "Nathan Hinkle", role: "Build", major: "ME", year: "'28", image: "/images/teams/NathanHinkle.png", linkedin: "https://www.linkedin.com/in/nathan-hinkle/" },
-    { name: "Sebastian Vasquez", role: "Designer", major: "ME", year: "'29", image: "/images/teams/SebastianVasquez.png", linkedin: "https://www.linkedin.com/in/sebastian-c-vasquez/" },
+    { name: "Will Schweisguth", role: "GATR2 Captain", major: "ME", year: "'28", image: "/images/teams/WillSchweisguth.jpg", linkedin: "https://www.linkedin.com/in/williamschw/" },
+    { name: "Brady Warner", role: "Programming Lead", major: "ME", year: "'28", image: "/images/teams/BradyWarner.jpg", linkedin: "https://www.linkedin.com/in/bradywarner1" },
+    { name: "Sebastian Vasquez", role: "Design Lead", major: "ME", year: "'29", image: "/images/teams/SebastianVasquez.jpg", linkedin: "https://www.linkedin.com/in/sebastian-c-vasquez/" },
+    { name: "Edison Lara-Bojay", role: "Electronics Lead", major: "EE", year: "'28", image: "/images/teams/EdisonLara-Bojay.jpg", linkedin: "https://www.linkedin.com/in/edison-lara-bojay/" },
+    { name: "David Arceo", role: "Designer & Builder", major: "BE", year: "'27", image: "/images/teams/DavidArceo.jpg", linkedin: "https://www.linkedin.com/in/david-arceo-zamora/" },
+    { name: "Theron Borguetti", role: "Designer & Electronics", major: "CPE", year: "'28", image: "/images/teams/TheronBorguetti.jpg", linkedin: "https://www.linkedin.com/in/theron-borguetti" },
+    { name: "Christian Caraballo", role: "Builder & Electronics", major: "EE", year: "'28", image: "/images/teams/ChristianCaraballo.jpg", linkedin: "https://www.linkedin.com/in/christiancaraballo/" },
+    { name: "Joseph Cavnar", role: "Designer", major: "ME", year: "'28", image: "/images/teams/JosephCavnar.jpg", linkedin: "https://www.linkedin.com/in/joseph-cavnar" },
+    { name: "Sagan Giardino", role: "Programmer & Electronics", major: "EE", year: "'28", image: "/images/teams/SaganGiardino.jpg", linkedin: "https://www.linkedin.com/in/sagangiardino/" },
+    { name: "Vania Guadarrama", role: "Designer & Builder", major: "ME", year: "'28", image: "/images/teams/VaniaGuadarrama.jpg", linkedin: "https://www.linkedin.com/in/vania-guadarrama/" },
+    { name: "Rohan Halarnkar", role: "Programmer", major: "EE", year: "'30", linkedin: "https://www.linkedin.com/in/rohanhalarnkar/" },
+    { name: "Luke Henderson", role: "Designer, Builder & Notebook", major: "ChE", year: "'30", image: "/images/teams/LukeHenderson.jpg" },
+    { name: "Nathan Hinkle", role: "Designer", major: "ME", year: "'28", image: "/images/teams/NathanHinkle.jpg", linkedin: "https://www.linkedin.com/in/nathan-hinkle/" },
+    { name: "Julien Jaldin", role: "Designer & Builder", major: "ME", year: "'30", image: "/images/teams/JulienJaldin.jpg", linkedin: "https://www.linkedin.com/in/julien-antonio-jaldin-72487b440" },
+    { name: "Khang Lam", role: "Builder", major: "ME", year: "'29", image: "/images/teams/KhangLam.jpg", linkedin: "https://www.linkedin.com/in/khang-lam1" },
+    { name: "Connor Martin", role: "Programmer", major: "CPE", year: "'28", image: "/images/teams/ConnorMartin.jpg", linkedin: "https://www.linkedin.com/in/connor-d-martin/" },
+    { name: "Cecily May", role: "Designer & Notebook", major: "BME", year: "'30", image: "/images/teams/CecilyMay.jpg", linkedin: "https://www.linkedin.com/in/cecilymay" },
+    { name: "Hector Nava", role: "Designer & Builder", major: "ME", year: "'28", image: "/images/teams/HectorNava.jpg", linkedin: "https://www.linkedin.com/in/hnava12/" },
+    { name: "Zack Parker", role: "Designer & Programmer", major: "ME", year: "'30", image: "/images/teams/ZackParker.jpg", linkedin: "https://www.linkedin.com/in/zackary-parker" },
+    { name: "Ananya Srivatsan", role: "Builder & Notebook", major: "NE", year: "'30", image: "/images/teams/AnanyaSrivatsan.jpg", linkedin: "https://www.linkedin.com/in/ananya-srivatsan02" },
+    { name: "Landry Vitale", role: "Programmer & Electronics", major: "EE", year: "'30", image: "/images/teams/LandryVitale.jpg", linkedin: "https://www.linkedin.com/in/landry-vitale-04394b42b/" },
+    { name: "Daniel Weber", role: "Designer & Builder", major: "ME", year: "'30", image: "/images/teams/DanielWeber.jpg", linkedin: "https://www.linkedin.com/in/daniel-weber-324698446" },
+    { name: "Weston Zamora", role: "Designer & Builder", major: "ME", year: "'30", image: "/images/teams/WestonZamora.jpg", linkedin: "https://www.linkedin.com/in/weston-zamora-a28a30272" },
   ],
-  // Alumni: newest graduation year first; same year alphabetically by last name
+  // Alumni: most recent departures first
   alumni: [
+    { name: "Anastacia Delany", role: "GATR2", major: "ME", year: "'27", image: "/images/teams/AnastaciaDelany.jpg", linkedin: "https://www.linkedin.com/in/anastacia-delany/" },
+    { name: "Sarah Kim", role: "External VP", major: "ACT", year: "'27", image: "/images/teams/SarahKim.jpg", linkedin: "https://www.linkedin.com/in/sarahkimuf/" },
+    { name: "Cannon Spencer", role: "President", major: "CPE", year: "'26", image: "/images/teams/CannonSpencer.png", linkedin: "https://www.linkedin.com/in/cannon-spencer/" },
     { name: "Safid Alam", role: "GATR2", major: "ME", year: "'29", image: "/images/teams/SafidAlam.png", linkedin: "" },
     { name: "Seanpaul Areas", role: "GATR2", major: "ASE", year: "'29", image: "/images/teams/SeanpaulAreas.png", linkedin: "" },
     { name: "Emanuele Cavallaro", role: "GATR2", major: "ME", year: "'29", image: "/images/teams/EmanueleCavallaro.png", linkedin: "" },
     { name: "Maxene Davis", role: "GATR2", major: "ME", year: "'29", image: "/images/teams/MaxeneDavis.png", linkedin: "https://www.linkedin.com/in/maxenedavis/" },
     { name: "Nathaniel Levine", role: "GATR2", major: "BBA", year: "'29", image: "/images/teams/NathanielLevine.png", linkedin: "https://www.linkedin.com/in/nathaniel-levine/" },
+    { name: "Sebastian Lopez", role: "GATR1", major: "ME", year: "'29", image: "/images/teams/SebastianLopez.png", linkedin: "https://www.linkedin.com/in/sebaslope/" },
     { name: "Alec McEwen", role: "GATR1", major: "CPE", year: "'29", image: "/images/teams/AlecMcewen.png", linkedin: "https://www.linkedin.com/in/alec-mcewen-814537366/" },
+    { name: "Corina Polanco", role: "GATR1", major: "ME", year: "'29", image: "/images/teams/CorinaPolanco.png", linkedin: "" },
     { name: "Kyle Resetar", role: "GATR2", major: "ME", year: "'29", image: "/images/teams/KyleResetar.png", linkedin: "https://www.linkedin.com/in/kyle-resetar-94b171386/" },
+    { name: "Vennela Sadineni", role: "GATR2", major: "CPE", year: "'29", image: "/images/teams/VennelaSadineni.png", linkedin: "https://www.linkedin.com/in/vennela-sadineni-662811293/" },
     { name: "Kaitlyn Campo", role: "GATR2", major: "ME", year: "'28", image: "/images/teams/KaitlynCampo.png", linkedin: "https://www.linkedin.com/in/kaitlyncampo/" },
+    { name: "Brian Lin", role: "GATR1", major: "ME", year: "'28", image: "/images/teams/BrianLin.png", linkedin: "https://www.linkedin.com/in/brian-linuf/" },
     { name: "Ailey Smith", role: "GATR1 Captain", major: "ME", year: "'28", image: "/images/teams/AileySmith.png", linkedin: "https://www.linkedin.com/in/aileyksmith/" },
     { name: "Ryan Littler", role: "GATR2", major: "ME", year: "'27", image: "/images/teams/RyanLittler.png", linkedin: "https://www.linkedin.com/in/ryan-littler/" },
     { name: "Lucas Salas", role: "GATR2 Captain", major: "ME", year: "'27", image: "/images/teams/LucasSalas.png", linkedin: "https://www.linkedin.com/in/lucas-salas/" },
@@ -133,14 +151,27 @@ const ORGANIZATION_ROSTER: {
  * card in a clickable link that opens in a new tab.
  */
 const MemberCard = ({ m }: { m: RosterMember }) => {
+  const initials = m.name
+    .split(" ")
+    .filter(Boolean)
+    .slice(0, 2)
+    .map((part) => part[0])
+    .join("")
+    .toUpperCase();
   const cardContent = (
     <div className="group cursor-pointer">
       <div className="aspect-square bg-surface mb-3 overflow-hidden rounded-2xl">
-        <img
-          src={m.image || "/api/placeholder/300/300"}
-          alt={m.name}
-          className="w-full h-full rounded-2xl object-cover"
-        />
+        {m.image ? (
+          <img
+            src={m.image}
+            alt={m.name}
+            className="w-full h-full rounded-2xl object-cover"
+          />
+        ) : (
+          <div className="flex h-full w-full items-center justify-center text-2xl font-semibold text-ink-muted">
+            {initials}
+          </div>
+        )}
       </div>
       <div className="font-heading text-[15px] font-medium text-ink group-hover:text-accent transition-colors">
         {m.name}
